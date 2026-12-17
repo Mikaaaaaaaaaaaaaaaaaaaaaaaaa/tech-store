@@ -1,15 +1,15 @@
-# ⚡ TechStore
+# 🛒 TechStore
  
-E-commerce de productos tecnológicos, desarrollado como proyecto final de **Taller Web 2**.
+E-commerce de productos tecnológicos, desarrollado como proyecto final de la materia **TALLER WEB 2**.
  
 ![Angular](https://img.shields.io/badge/Angular-22-DD0031?logo=angular&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-Express_5-339933?logo=nodedotjs&logoColor=white)
 ![Prisma](https://img.shields.io/badge/Prisma-7-2D3748?logo=prisma&logoColor=white)
 ![SQL Server](https://img.shields.io/badge/SQL_Server-database-CC2927)
+
+<br>
  
-<img src="https://raw.githubusercontent.com/Mikaaaaaaaaaaaaaaaaaaaaaaaaa/tech-store/main/assets/01.gif" alt="Catálogo de TechStore" width="800">
- 
-## ✨ Funcionalidades
+## ✨ FUNCIONALIDADES
  
 **Tienda**
 - Catálogo con búsqueda, filtro por categoría, orden por precio y paginado
@@ -26,25 +26,33 @@ E-commerce de productos tecnológicos, desarrollado como proyecto final de **Tal
  
 **Administración**
 - Alta, modificación y baja lógica de productos
+
+ <br>
  
-## 🎬 Demo
+<div align="center">
+<h2>🎬 DEMOSTRACIÓN DEL PROYECTO 🎬</h2>
+
+| CATÁLOGO | BÚSQUEDA |
+| :---: | :---: |
+| <img src="https://raw.githubusercontent.com/Mikaaaaaaaaaaaaaaaaaaaaaaaaa/tech-store/main/assets/01.gif" alt="Catálogo de TechStore" width="100%"> | <img src="https://raw.githubusercontent.com/Mikaaaaaaaaaaaaaaaaaaaaaaaaa/tech-store/main/assets/02.gif" alt="Búsqueda de productos" width="100%"> |
+
+<br>
+
+| FILTROS Y ORDEN | COMPRA |
+| :---: | :---: |
+| <img src="https://raw.githubusercontent.com/Mikaaaaaaaaaaaaaaaaaaaaaaaaa/tech-store/main/assets/03.gif" alt="Filtro por categoría y orden por precio" width="100%"> | <img src="https://raw.githubusercontent.com/Mikaaaaaaaaaaaaaaaaaaaaaaaaa/tech-store/main/assets/06.gif" alt="Carrito y checkout" width="100%"> |
+
+<br>
+
+| ADMIN: MODIFICAR PRODUCTO | ADMIN: DAR DE BAJA UN PRODUCTO |
+| :---: | :---: |
+| <img src="https://raw.githubusercontent.com/Mikaaaaaaaaaaaaaaaaaaaaaaaaa/tech-store/main/assets/04.gif" alt="Modificación de un producto" width="100%"> | <img src="https://raw.githubusercontent.com/Mikaaaaaaaaaaaaaaaaaaaaaaaaa/tech-store/main/assets/05.gif" alt="Baja de un producto" width="100%"> |
+
+</div>
+
+<br>
  
-### Búsqueda
-<img src="https://raw.githubusercontent.com/Mikaaaaaaaaaaaaaaaaaaaaaaaaa/tech-store/main/assets/02.gif" alt="Búsqueda de productos" width="800">
- 
-### Filtros y orden
-<img src="https://raw.githubusercontent.com/Mikaaaaaaaaaaaaaaaaaaaaaaaaa/tech-store/main/assets/03.gif" alt="Filtro por categoría y orden por precio" width="800">
- 
-### Compra
-<img src="https://raw.githubusercontent.com/Mikaaaaaaaaaaaaaaaaaaaaaaaaa/tech-store/main/assets/06.gif" alt="Carrito y checkout" width="800">
- 
-### Admin: modificar un producto
-<img src="https://raw.githubusercontent.com/Mikaaaaaaaaaaaaaaaaaaaaaaaaa/tech-store/main/assets/04.gif" alt="Modificación de un producto" width="800">
- 
-### Admin: dar de baja un producto
-<img src="https://raw.githubusercontent.com/Mikaaaaaaaaaaaaaaaaaaaaaaaaa/tech-store/main/assets/05.gif" alt="Baja de un producto" width="800">
- 
-## 🛠️ Tecnologías
+## 🛠️ TECNOLOGÍAS
  
 | Capa | Stack |
 |---|---|
@@ -52,8 +60,10 @@ E-commerce de productos tecnológicos, desarrollado como proyecto final de **Tal
 | Backend | Node.js, Express 5, TypeScript |
 | Datos | Prisma 7, SQL Server |
 | Seguridad | JWT, hash de contraseñas con `scrypt` |
- 
-## 📁 Estructura
+
+<br>
+
+## 📁 ESTRUCTURA
  
 ```
 tech-store/
@@ -61,8 +71,10 @@ tech-store/
 ├── backend/   # API REST (Express + Prisma)
 └── assets/    # GIFs de este README
 ```
- 
-## 🚀 Cómo levantarlo
+
+<br>
+
+## 🚀 CÓMO LEVANTARLO
  
 Necesitás Node.js y SQL Server (con TCP/IP y autenticación mixta activados).
  
@@ -109,7 +121,9 @@ UPDATE users SET role = 'ADMIN' WHERE email = 'tu-mail@ejemplo.com';
 ```
  
 Cerrá sesión y volvé a entrar.
- 
+
+<br>
+
 ## 🔌 API
  
 | Método | Ruta | Acceso |
